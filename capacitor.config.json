@@ -1,0 +1,8 @@
+{
+  "appId": "com.cleveroffice.chromasort",
+  "appName": "Chroma Sort",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
